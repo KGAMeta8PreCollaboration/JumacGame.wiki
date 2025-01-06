@@ -16,10 +16,10 @@ Welcome to the JumacGame wiki!
 
 ### 접근 지정자
 
-public: 인스펙터에서 보이며, 외부에서 접근 가능한 멤버.
-private: 인스펙터에서 안 보이고, 외부에서 접근 불가한 멤버.
-[SerializeField] private: 인스펙터에서 보이지만, 외부 접근은 불가한 멤버.
-[HideInInspector] public: 인스펙터에서 안 보이지만, 외부 접근은 가능한 멤버.
+public: 인스펙터에서 보이며, 외부에서 접근 가능한 멤버.  
+private: 인스펙터에서 안 보이고, 외부에서 접근 불가한 멤버.  
+[SerializeField] private: 인스펙터에서 보이지만, 외부 접근은 불가한 멤버.  
+[HideInInspector] public: 인스펙터에서 안 보이지만, 외부 접근은 가능한 멤버.  
 
 
 
