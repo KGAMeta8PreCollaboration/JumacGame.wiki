@@ -1,6 +1,6 @@
 Welcome to the JumacGame wiki!
 
-### git commit convention
+## git commit convention
 
 - FEAT: 새 기능 구현(cs 파일)
 - FIX: 버그 수정
@@ -11,3 +11,15 @@ Welcome to the JumacGame wiki!
 예시 ) 
 1. [FEAT] : 플레이어 움직임 기능 추가
 2. [FIX] : 에너미 벽 끼임 버그 수정
+
+## code convection
+
+### 접근 지정자
+
+public: 인스펙터에서 보이며, 외부에서 접근 가능한 멤버.
+private: 인스펙터에서 안 보이고, 외부에서 접근 불가한 멤버.
+[SerializeField] private: 인스펙터에서 보이지만, 외부 접근은 불가한 멤버.
+[HideInInspector] public: 인스펙터에서 안 보이지만, 외부 접근은 가능한 멤버.
+
+
+
